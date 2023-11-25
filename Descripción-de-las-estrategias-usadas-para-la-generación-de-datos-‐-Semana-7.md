@@ -1,0 +1,1 @@
+Descripción de las estrategias usadas para la generación de datos - Semana 7
