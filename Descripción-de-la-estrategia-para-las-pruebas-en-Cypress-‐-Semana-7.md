@@ -8,7 +8,11 @@ En este informe, se analizará detalladamente la suite de pruebas implementada e
 
 La arquitectura de esta suite de pruebas en Cypress está basada en los resultados y en los diseños de las pruebas para los sprints de las semans 5 y 6, y está organizada en carpetas que reflejan la estructura de las funcionalidades a probar, como iniciar sesión, crear miembro, crear página, crear post, manejar staff y manejar tags. Se emplea el patrón Given When Then con lenguaje Gherkin, facilitando la comprensión y la colaboración entre desarrolladores. Además, se implementa un patrón de diseño Page Object para organizar las interacciones con la interfaz de usuario y fomentar la reutilización del código. Finalmente, se agregan las estrategias de generación de pool de datos a priori, pool de datos pseudo aleatorio dinámico y pool de datos aleatorio.
 
-### Tipo de datos utilizados
+### Patrón Given-When-Then y Page Object
+
+Como consecuencia de las pruebas diseñadas para la semana 5 y 6, el patrón Given-When-Then se implementa de manera clara y estructurada en los escenarios de prueba escritos en Gherkin que corresponden al sprint de esta semana. Igualmente, el patrón de diseño Page Object se emplea en la implementación del código Cypress. Para las diferentes funcionalidades, la clase encapsula las interacciones, proporcionando métodos para acciones específicas, como llenar campos, hacer clic en botones y validar resultados. Este enfoque mejora la modularidad y facilita el mantenimiento del código al centralizar las interacciones con la interfaz de usuario. El lenguaje Gherkin se utiliza para escribir escenarios de prueba de forma clara y comprensible. Los escenarios están estructurados en pasos Given-When-Then, lo que permite una fácil interpretación de las acciones y expectativas de cada prueba. El uso de Gherkin fomenta la colaboración entre los miembros del equipo al proporcionar una sintaxis común que puede ser entendida tanto por desarrolladores como por profesionales de pruebas.
+
+### Tipo de datos utilizados - Pools de datos
 
 #### Pool de datos "A Priori"
 
@@ -21,12 +25,6 @@ Se implementa un pool de datos dinámico mediante el uso de una API generada en 
 #### Pool de Datos Aleatorio
 
 Se utiliza el paquete Faker para generar datos de manera aleatoria durante la ejecución de las pruebas. Este enfoque proporciona variedad en los datos de entrada y evalúa cómo la aplicación maneja diferentes situaciones, como los límites de datos que se pueden ingresar en un campo (pruebas de carga). El oráculo se basa en la consistencia de las respuestas ante datos aleatorios.
-
-### Patrón Given-When-Then y Page Object
-
-Como consecuencia de las pruebas diseñadas para la semana 5 y 6, el patrón Given-When-Then se implementa de manera clara y estructurada en los escenarios de prueba escritos en Gherkin que corresponden al sprint de esta semana. Igualmente, el patrón de diseño Page Object se emplea en la implementación del código Cypress. Para las diferentes funcionalidades, la clase encapsula las interacciones, proporcionando métodos para acciones específicas, como llenar campos, hacer clic en botones y validar resultados. Este enfoque mejora la modularidad y facilita el mantenimiento del código al centralizar las interacciones con la interfaz de usuario. El lenguaje Gherkin se utiliza para escribir escenarios de prueba de forma clara y comprensible. Los escenarios están estructurados en pasos Given-When-Then, lo que permite una fácil interpretación de las acciones y expectativas de cada prueba. El uso de Gherkin fomenta la colaboración entre los miembros del equipo al proporcionar una sintaxis común que puede ser entendida tanto por desarrolladores como por profesionales de pruebas.
-
-### Pools de datos
 
 La diversidad de datos se logra mediante la implementación de tres pools de datos distintos: a priori, pseudo aleatorio dinámico y aleatorio. Cada pool aborda escenarios específicos, como datos válidos, datos inválidos y datos en los límites. Se espera que esta diversidad garantice una cobertura exhaustiva de casos de prueba, identificando posibles problemas en la manipulación y validación de datos por parte de la aplicación. El pool de datos a priori se agregó mediante un archivo JSON generado en Mockaroo, y representa a los datos genrados manualmente desde la semana 5; el pool de datos dinámico se generó mediante la implementación de una API, también en Mockaroo, el cual fue útil para poder generar textos más acordes con las pruebas, espcíficamente para las funcionalidades de crear página y crear post, en los cuales se agregan párrafos más largos de manera automática, lo cual a su vez permite comprobar las funcionalidades de la aplicación. Por su parte, el pool de datos aleatorios se implemetó con la librería Faker. Con el pool de datos aleatorios, se consiguieron hacer pruebas de límites al ingresar datos en los campos correspondientes a correos electrónicos y URLs.
 
