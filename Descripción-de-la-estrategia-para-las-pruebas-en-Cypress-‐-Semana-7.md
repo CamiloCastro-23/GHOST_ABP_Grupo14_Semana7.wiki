@@ -28,7 +28,7 @@ Se utiliza el paquete Faker para generar datos de manera aleatoria durante la ej
 
 La diversidad de datos se logra mediante la implementación de tres pools de datos distintos: a priori, pseudo aleatorio dinámico y aleatorio. Cada pool aborda escenarios específicos, como datos válidos, datos inválidos y datos en los límites. Se espera que esta diversidad garantice una cobertura exhaustiva de casos de prueba, identificando posibles problemas en la manipulación y validación de datos por parte de la aplicación. El pool de datos a priori se agregó mediante un archivo JSON generado en Mockaroo, y representa a los datos genrados manualmente desde la semana 5; el pool de datos dinámico se generó mediante la implementación de una API, también en Mockaroo, el cual fue útil para poder generar textos más acordes con las pruebas, espcíficamente para las funcionalidades de crear página y crear post, en los cuales se agregan párrafos más largos de manera automática, lo cual a su vez permite comprobar las funcionalidades de la aplicación. Por su parte, el pool de datos aleatorios se implemetó con la librería Faker. Con el pool de datos aleatorios, se consiguieron hacer pruebas de límites al ingresar datos en los campos correspondientes a correos electrónicos y URLs.
 
-### Oráculos de las pruebas
+### Relación entre los oráculos de las pruebas y los pools de datos
 
 #### Pruebas con pool de datos A Priori
 
