@@ -51,3 +51,10 @@ También encontramos que el pool de datos aleatorio, generado con herramientas c
 En cuanto a Mockaroo, hemos encontrado que la capacidad de generar datos dinámicos mediante una API ha demostrado ser especialmente valiosa de la mano con los patrones Page Object y Given When then, que permiten mantener el código de las pruebas de una manera práctica. En entornos ágiles donde los requisitos pueden cambiar rápidamente, esta flexibilidad para adaptarse a escenarios de prueba modificados sin redefinir manualmente conjuntos de datos es esencial. Esto agiliza el proceso de prueba y garantiza que las pruebas sean siempre relevantes. De igual modo, la separación de datos de prueba del código de prueba a través de pools facilita el mantenimiento del conjunto de pruebas. Actualizar o agregar nuevos escenarios de prueba se vuelve más sencillo, ya que los datos están centralizados y no entrelazados directamente con la lógica de las pruebas.
 
 Finalmente, podemos resaltar que el uso estratégico de pools de datos ha mejorado la calidad y la efectividad de las pruebas en la suite de Cypress para el CMS Ghost que hemos diseñado durante los sprints pasados porque proporciona una visión más completa del comportamiento de la aplicación bajo diversas condiciones y asegura también que el sistema esté preparado para enfrentar escenarios del mundo real de manera confiable. Esta estrategia demuestra ser esencial para garantizar la calidad y la integridad del software en un entorno dinámico de desarrollo.
+
+
+### Nota:
+
+Con base en el diseño de las pruebas para este sprint, y al tratarse de unas pruebas de carga en las que se exige a la apliacación para encontrar fallas, se espera que fallen 8 escenarios de prueba, 3 en la funcionalidad Crear Miembro y 5 en la funcionalidad Crear Post. Adjuntamos las fallas en dichas funcionalidades al ejecutar las pruebas, las cuales fueron reportadas consecuentemente en el sistema de registro de incidencias de este repositorio:
+
+![image](https://github.com/CamiloCastro-MISO/GHOST_ABP_Grupo14_Semana7/assets/142316799/47adb016-0e3e-42ea-86b4-b973b0993cb6)
