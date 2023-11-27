@@ -55,6 +55,6 @@ Finalmente, podemos resaltar que el uso estratégico de pools de datos ha mejora
 
 ### Nota:
 
-Con base en el diseño de las pruebas para este sprint, y al tratarse de unas pruebas de carga en las que se exige a la apliacación para encontrar fallas, se espera que fallen 8 escenarios de prueba, 3 en la funcionalidad Crear Miembro y 5 en la funcionalidad Crear Post. Adjuntamos las fallas en dichas funcionalidades al ejecutar las pruebas, las cuales fueron reportadas consecuentemente en el sistema de registro de incidencias de este repositorio:
+Con base en el diseño de las pruebas para este sprint, y al tratarse de unas pruebas de carga en las que se exige a la apliacación para encontrar fallas, se espera que fallen 8 escenarios de prueba, 3 en la funcionalidad Crear Miembro y 5 en la funcionalidad Crear Post. Adjuntamos las fallas en dichas funcionalidades al ejecutar las pruebas, **las cuales fueron reportadas consecuentemente en el sistema de registro de incidencias de este repositorio**:
 
 ![image](https://github.com/CamiloCastro-MISO/GHOST_ABP_Grupo14_Semana7/assets/142316799/47adb016-0e3e-42ea-86b4-b973b0993cb6)
